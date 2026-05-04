@@ -1,0 +1,39 @@
+=== CpG Island Promoter 마커셋 통합 요약 ===
+
+최종 마커 수: 5405 (1kb windows)
+
+카테고리 분포:
+  B  (Vogelstein 125):        125
+  C  (Roadmap H3K4me3):       2724
+  TH (Tumor vs Healthy cfDNA): 2540
+  E  (Tissue of Origin):      1953
+
+포함 전략: (B ∪ TH_selected ∪ E) OR C  [|diff|>0.20 & p<0.01]
+  TH 선택: TH∩E 전부(1754) + TH-only top-300/cancer(786) = 2540
+  D (Tumor vs Normal) 제외: cfDNA에서 분류력 없는 D-only 마커 배제
+  B ∪ TH ∪ E: 2861
+  C (Roadmap): 2724 (C only: 2544)
+  최종: 5405
+  (1kb 정규화 후: 5405)
+
+조직별 genes:
+  ABL1: 1
+  ACVR1B: 1
+  AKT1: 1
+  ALK: 1
+  AMER1: 1
+  AR: 1
+  ARID1A: 1
+  ARID2: 2
+  ASXL1: 1
+  ATM: 1
+  ATRX: 1
+  AXIN1: 1
+  B2M: 1
+  BAP1: 2
+  BCL2: 1
+  BCOR: 1
+  BRAF: 1
+  BRCA1: 1
+  BRCA2: 1
+  CARD11: 1

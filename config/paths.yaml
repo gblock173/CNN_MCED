@@ -1,0 +1,20 @@
+project_root: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED"
+
+# 데이터
+marker_file: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/resource/marker_ref_processed/cpgi_cancer_tissue_marker_hg38.marker.tsv"
+split_dir: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/data/split"
+input_dir: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input"
+sample_info_xlsx: "/imbdx/rnd/ALScreen/dev/lovemun/00_sample_info/15Cancer_sample_information_2603_ARPA.xlsx"
+
+# 산출물
+feature_dir: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/features"
+bioresnet_ckpt_dir: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/models/bioresnet_regions"
+models_dir: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/models"
+results_dir: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/results"
+
+# 참조
+reference_fasta: "/imbdx/rnd/reference/GRCh38/Homo_sapiens_assembly38.MaskV1.fasta"
+
+# 기존 코드 참조 (재사용)
+bioresnet_code: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/20.Colon_CNN_All_marker_genes/Code"
+gradcam_ref: "/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/21.Colon_IsCancer_clean_NoVal/scripts/visualize_region_gradcam.py"

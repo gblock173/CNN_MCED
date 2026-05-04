@@ -1,0 +1,23 @@
+# BioResNet per-region 학습 (Stage 0)
+bioresnet:
+  epochs: 100
+  lr: 1.0e-4
+  pos_weight: 2.0       # healthy:cancer 비율 보정
+  patience: 15
+  val_ratio: 0.15
+  batch_size: 64
+  in_channels: 9
+
+# Flat Attention MIL 학습 (Stage 2)
+mil:
+  epochs: 50
+  lr: 1.0e-4
+  patience: 10
+  val_ratio: 0.15
+  batch_size: 32
+  feature_dim: 256
+  attention: "softmax"   # softmax or sparsemax
+  classifier_hidden: 64
+  classifier_dropout: 0.25
+
+seed: 42

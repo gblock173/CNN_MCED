@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -N cpgi_bioresnet
+#PBS -q gpu
+#PBS -l select=1:ncpus=4:ngpus=1:mem=32gb
+#PBS -J 0-53
+#PBS -j oe
+#PBS -o /imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/pbs/logs/
+
+source activate gpu_jyj
+
+BASE=/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED
+
+MARKERS_PER_JOB=100
+START=$((PBS_ARRAY_INDEX * MARKERS_PER_JOB))
+END=$((START + MARKERS_PER_JOB))
+
+echo "Job ${PBS_ARRAY_INDEX}: markers ${START}-${END}"
+echo "Start: $(date)"
+
+python3 ${BASE}/scripts/0_train_bioresnet.py \
+    --marker_start ${START} \
+    --marker_end ${END}
+
+echo "End: $(date)"

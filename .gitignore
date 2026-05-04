@@ -1,0 +1,46 @@
+# Large data directories
+features/
+features_too_*/
+features_top200/
+features_chunk_smoke/
+Input/
+Feature/
+models/
+logs/
+
+# Resource: large intermediate files (keep small bed/TSV markers)
+resource/marker_ref_processed/*.pkl
+resource/marker_ref_processed/D_*_stats.tsv
+resource/marker_ref_processed/E_*_stats.tsv
+resource/marker_ref_processed/amf_*.npy
+
+# Results: keep metrics.json + small files; exclude big artifacts
+results/**/attention/
+results/**/attention_per_cancer/
+results/**/figures/
+results/**/*.npy
+results/**/oof_*.npz
+
+# PBS run logs
+pbs/logs/
+
+# Misc artifacts
+bad_h5_files.txt
+*.bak
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

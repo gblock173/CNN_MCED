@@ -1,0 +1,23 @@
+#!/bin/bash
+#PBS -N cpgi_bioresnet_too
+#PBS -q workq
+#PBS -l select=1:ncpus=4:mem=32gb
+#PBS -l ngpus=1
+#PBS -J 0-45
+#PBS -j oe
+#PBS -o /imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/pbs/logs/
+
+source activate gpu_jyj
+
+BASE=/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED
+
+MARKERS_PER_JOB=100
+START=0
+END=0
+
+echo Job : C∪E markers -
+echo Start: Wed Apr 22 09:53:36 2026
+
+python3 /scripts/0_train_bioresnet_too.py     --marker_start      --marker_end          --gpu 0
+
+echo End: Wed Apr 22 09:53:36 2026

@@ -1,0 +1,6 @@
+{
+  "task": "binary_pan_cancer",
+  "n_test": 720,
+  "auc": 0.9125806176882757,
+  "sens_at_spec95": 0.6377952755905512
+}

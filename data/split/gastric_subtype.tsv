@@ -1,0 +1,89 @@
+sample_id	h5_path	split	subtype	label
+ASC2538_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2538_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2539_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2539_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2540_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2540_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2541_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2541_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2542_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2542_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2543_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2543_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2544_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2544_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2545_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2545_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2548_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2548_230428_HW25M.h5	Train	Signet ring cell carcinoma	1
+ASC2549_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2549_230428_HW25M.h5	Train	Signet ring cell carcinoma	1
+ASC2551_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2551_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2552_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2552_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2553_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2553_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2554_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2554_230428_HW25M.h5	Train	Tubular adenocarcinoma	0
+ASC2558_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2558_230428_HW25M.h5	Train	Signet ring cell carcinoma	1
+ASC2559_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2559_230428_HW25M.h5	Train	Signet ring cell carcinoma	1
+ASC2599_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2599_230512_HVYHF.h5	Train	Signet ring cell carcinoma	1
+ASC2600_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2600_230512_HVYHF.h5	Train	Signet ring cell carcinoma	1
+ASC2601_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2601_230512_HVYHF.h5	Train	Signet ring cell carcinoma	1
+ASC2602_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2602_230512_HVYHF.h5	Train	Signet ring cell carcinoma	1
+ASC2603_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2603_230512_HVYHF.h5	Train	Tubular adenocarcinoma	0
+ASC2606_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2606_230512_HVYHF.h5	Train	Tubular adenocarcinoma	0
+ASC2607_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2607_230512_HVYHF.h5	Train	Tubular adenocarcinoma	0
+ASC2608_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2608_230512_HVYHF.h5	Train	Tubular adenocarcinoma	0
+ASC2611_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2611_230512_HVYHF.h5	Train	Signet ring cell carcinoma	1
+ASC2629_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2629_230512_HVYGH.h5	Train	Tubular adenocarcinoma	0
+ASC2632_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2632_230512_HVYGH.h5	Train	Tubular adenocarcinoma	0
+ASC2637_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2637_230512_HVYGH.h5	Train	Tubular adenocarcinoma	0
+ASC2639_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2639_230512_HVYGH.h5	Train	Tubular adenocarcinoma	0
+ASC2640_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2640_230512_HVYGH.h5	Train	Signet ring cell carcinoma	1
+ASC2642_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2642_230512_HVYGH.h5	Train	Tubular adenocarcinoma	0
+ASC2643_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2643_230512_HVYGH.h5	Train	Signet ring cell carcinoma	1
+ASC2660_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2660_230524_HVYJY.h5	Train	Tubular adenocarcinoma	0
+ASC2661_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2661_230524_HVYJY.h5	Train	Tubular adenocarcinoma	0
+ASC2664_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2664_230519_HVY53.h5	Train	Signet ring cell carcinoma	1
+ASC2665_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2665_230524_HVYJY.h5	Train	Signet ring cell carcinoma	1
+ASC2667_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2667_230524_HVYJY.h5	Train	Tubular adenocarcinoma	0
+ASC2668_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2668_230524_HVYJY.h5	Train	Tubular adenocarcinoma	0
+ASC2670_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2670_230524_HVYJY.h5	Train	Signet ring cell carcinoma	1
+ASC2673_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2673_230524_HVYJY.h5	Train	Tubular adenocarcinoma	0
+ASC2674_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2674_230524_HVYJY.h5	Train	Tubular adenocarcinoma	0
+ASC2677_230526_HVYJN	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2677_230526_HVYJN.h5	Train	Signet ring cell carcinoma	1
+ASC2678_230526_HVYJN	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2678_230526_HVYJN.h5	Train	Signet ring cell carcinoma	1
+ASC2680_230526_HVYJN	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2680_230526_HVYJN.h5	Train	Tubular adenocarcinoma	0
+ASC2681_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2681_230519_HVY53.h5	Train	Tubular adenocarcinoma	0
+ASC2682_230526_HVYJN	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2682_230526_HVYJN.h5	Train	Tubular adenocarcinoma	0
+ASC2683_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2683_230519_HVY53.h5	Train	Tubular adenocarcinoma	0
+ASC2685_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2685_230519_HVY53.h5	Train	Tubular adenocarcinoma	0
+ASC2725_230607_HVYJJ	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2725_230607_HVYJJ.h5	Train	Signet ring cell carcinoma	1
+ASC3828_240315_HCW2M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3828_240315_HCW2M.h5	Train	Tubular adenocarcinoma	0
+ASC3829_240315_HCW2M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3829_240315_HCW2M.h5	Train	Tubular adenocarcinoma	0
+ASC3830_240315_HCW2M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3830_240315_HCW2M.h5	Train	Tubular adenocarcinoma	0
+ASC3831_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3831_240320_HG5MM.h5	Train	Tubular adenocarcinoma	0
+ASC3834_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3834_240320_HG5MM.h5	Train	Signet ring cell carcinoma	1
+ASC3835_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3835_240320_HG5MM.h5	Train	Signet ring cell carcinoma	1
+ASC3840_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3840_240320_HG5MM.h5	Train	Signet ring cell carcinoma	1
+ASC3841_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3841_240320_HG5MM.h5	Train	Tubular adenocarcinoma	0
+ASC2547_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2547_230428_HW25M.h5	Test	Signet ring cell carcinoma	1
+ASC2550_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2550_230428_HW25M.h5	Test	Tubular adenocarcinoma	0
+ASC2555_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2555_230428_HW25M.h5	Test	Tubular adenocarcinoma	0
+ASC2556_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2556_230428_HW25M.h5	Test	Signet ring cell carcinoma	1
+ASC2557_230428_HW25M	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2557_230428_HW25M.h5	Test	Tubular adenocarcinoma	0
+ASC2604_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2604_230512_HVYHF.h5	Test	Tubular adenocarcinoma	0
+ASC2605_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2605_230512_HVYHF.h5	Test	Tubular adenocarcinoma	0
+ASC2609_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2609_230512_HVYHF.h5	Test	Tubular adenocarcinoma	0
+ASC2610_230512_HVYHF	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2610_230512_HVYHF.h5	Test	Tubular adenocarcinoma	0
+ASC2628_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2628_230512_HVYGH.h5	Test	Signet ring cell carcinoma	1
+ASC2631_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2631_230512_HVYGH.h5	Test	Tubular adenocarcinoma	0
+ASC2633_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2633_230512_HVYGH.h5	Test	Signet ring cell carcinoma	1
+ASC2634_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2634_230512_HVYGH.h5	Test	Tubular adenocarcinoma	0
+ASC2635_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2635_230512_HVYGH.h5	Test	Tubular adenocarcinoma	0
+ASC2638_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2638_230512_HVYGH.h5	Test	Tubular adenocarcinoma	0
+ASC2641_230512_HVYGH	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2641_230512_HVYGH.h5	Test	Signet ring cell carcinoma	1
+ASC2662_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2662_230524_HVYJY.h5	Test	Tubular adenocarcinoma	0
+ASC2663_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2663_230524_HVYJY.h5	Test	Tubular adenocarcinoma	0
+ASC2666_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2666_230524_HVYJY.h5	Test	Tubular adenocarcinoma	0
+ASC2669_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2669_230524_HVYJY.h5	Test	Tubular adenocarcinoma	0
+ASC2671_230524_HVYJY	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2671_230524_HVYJY.h5	Test	Tubular adenocarcinoma	0
+ASC2672_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2672_230519_HVY53.h5	Test	Signet ring cell carcinoma	1
+ASC2675_230526_HVYJN	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2675_230526_HVYJN.h5	Test	Tubular adenocarcinoma	0
+ASC2679_230526_HVYJN	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2679_230526_HVYJN.h5	Test	Tubular adenocarcinoma	0
+ASC2684_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2684_230519_HVY53.h5	Test	Tubular adenocarcinoma	0
+ASC2686_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2686_230519_HVY53.h5	Test	Tubular adenocarcinoma	0
+ASC2687_230519_HVY53	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2687_230519_HVY53.h5	Test	Tubular adenocarcinoma	0
+ASC2724_230607_HVYJJ	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC2724_230607_HVYJJ.h5	Test	Tubular adenocarcinoma	0
+ASC3833_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3833_240320_HG5MM.h5	Test	Tubular adenocarcinoma	0
+ASC3836_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3836_240320_HG5MM.h5	Test	Signet ring cell carcinoma	1
+ASC3839_240320_HG5MM	/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/Input/ASC3839_240320_HG5MM.h5	Test	Signet ring cell carcinoma	1

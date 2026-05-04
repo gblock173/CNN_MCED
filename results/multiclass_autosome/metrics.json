@@ -1,0 +1,5 @@
+{
+  "task": "multiclass",
+  "n_test": 381,
+  "accuracy": 0.1968503937007874
+}

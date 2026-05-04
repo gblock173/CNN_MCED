@@ -1,0 +1,47 @@
+#!/bin/bash
+#PBS -N cpgi_input
+#PBS -q screen
+#PBS -l select=1:ncpus=4:mem=16gb
+#PBS -J 0-2615
+#PBS -j oe
+#PBS -o /imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED/pbs/logs/
+
+source activate gpu_jyj
+
+BASE=/imbdx/rnd/ALScreen/dev/jyj/000.PAPER/ReadPatternCNN/30.CpGI_MCED
+SAMPLE_LIST=${BASE}/resource/marker_ref_processed/sample_list_cfDNA.tsv
+MARKER=${BASE}/resource/marker_ref_processed/cpgi_cancer_tissue_marker_hg38.marker.tsv
+SCRIPT=${BASE}/scripts/Input_maker_9channel_each_Sample.v4.py
+OUTPATH=${BASE}/Input
+
+# PBS_ARRAY_INDEX = 0-based line in sample list (skip header)
+LINE=$((PBS_ARRAY_INDEX + 2))
+ROW=$(sed -n "${LINE}p" ${SAMPLE_LIST})
+
+SAMPLE_NAME=$(echo "$ROW" | cut -f1)
+BAM_PATH=$(echo "$ROW" | cut -f3)
+
+if [ -z "$SAMPLE_NAME" ] || [ -z "$BAM_PATH" ]; then
+    echo "ERROR: empty sample or bam at index ${PBS_ARRAY_INDEX}"
+    exit 1
+fi
+
+# 이미 완료된 샘플 스킵 (1KB 이상만 유효)
+H5_FILE="${OUTPATH}/${SAMPLE_NAME}.h5"
+if [ -f "${H5_FILE}" ] && [ $(stat -c%s "${H5_FILE}") -gt 1024 ]; then
+    echo "SKIP: ${SAMPLE_NAME} already exists ($(stat -c%s ${H5_FILE}) bytes)"
+    exit 0
+fi
+# 깨진 파일 삭제
+rm -f "${H5_FILE}"
+
+echo "Processing: ${SAMPLE_NAME} (index=${PBS_ARRAY_INDEX})"
+echo "BAM: ${BAM_PATH}"
+
+python3 ${SCRIPT} \
+    --marker_file ${MARKER} \
+    --name ${SAMPLE_NAME} \
+    --bam ${BAM_PATH} \
+    --outpath ${OUTPATH}
+
+echo "Done: ${SAMPLE_NAME}"
